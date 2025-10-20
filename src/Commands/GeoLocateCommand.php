@@ -1,12 +1,12 @@
 <?php
 
-namespace VendorName\Skeleton\Commands;
+namespace RPWebDevelopment\GeoLocate\Commands;
 
 use Illuminate\Console\Command;
 
-class SkeletonCommand extends Command
+class GeoLocateCommand extends Command
 {
-    public $signature = 'skeleton';
+    public $signature = 'geo-locate';
 
     public $description = 'My command';
 
